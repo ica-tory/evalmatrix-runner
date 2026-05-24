@@ -1,0 +1,16 @@
+{
+  "name": "evalmatrix-runner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Run prompt-variant matrices over JSONL webhook fixtures and write a Markdown score table.",
+  "author": "Maya Wallace",
+  "scripts": {
+    "start": "node --experimental-strip-types src/evalmatrix.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/matrix.ts && node --experimental-strip-types --check src/report.ts && node --experimental-strip-types --check src/evalmatrix.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
